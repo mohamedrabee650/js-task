@@ -1,0 +1,7 @@
+.modify{
+    background-color: red;
+    color: white;
+    padding: 8px;
+    text-align: center;
+    transition: all 1s linear;
+}
